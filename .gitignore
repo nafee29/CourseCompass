@@ -1,0 +1,16 @@
+node_modules/
+.env
+server/.pgdata/
+server/.pgdata-test/
+client/dist/
+*.log
+# Personal transcript / coursework documents: keep out of the repository
+sos.pdf
+labs material/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/shots/
+.impeccable/questions/
+.claude/
+.vercel/
+Lab Semester Project Guidelines+Proposal.pdf

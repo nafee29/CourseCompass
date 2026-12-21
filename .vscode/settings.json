@@ -1,0 +1,4 @@
+{
+  "files.exclude": { "**/node_modules": true, "server/.pgdata*": true },
+  "search.exclude": { "**/node_modules": true, "client/dist": true, "server/.pgdata*": true }
+}

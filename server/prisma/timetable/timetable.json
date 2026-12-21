@@ -1,0 +1,6985 @@
+{
+ "source": "4 - Computer Science - Time Table - (BCS-BSE-BAI-BDS-BCT) - Fall 2026.pdf",
+ "term": "Fall 2026",
+ "classes": [
+  {
+   "class": "BCS-1A",
+   "capacity": 100,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 510,
+     "end": 630,
+     "room": "106 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 510,
+     "end": 630,
+     "room": "106 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 510,
+     "end": 600,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 510,
+     "end": 690,
+     "room": "CL-7 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM104",
+     "title": "Functional English",
+     "start": 510,
+     "end": 690,
+     "room": "G-08 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 780,
+     "room": "107 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 780,
+     "room": "107 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 510,
+     "end": 690,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 870,
+     "room": "CL-7 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "start": 720,
+     "end": 840,
+     "room": "Seminar",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "Ms. Ayesha Hussain",
+     "lab": "Ms. Waliya Fatima"
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Mr. Rizwan Rashid",
+     "lab": "Anayat Ullah"
+    },
+    {
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "teacher": "Ms. Shazia Mehboob (VF)",
+     "lab": null
+    },
+    {
+     "code": "HUM104",
+     "title": "Functional English",
+     "teacher": "Mr. Ali Naqi (VF)",
+     "lab": null
+    },
+    {
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "teacher": "Dr. Fawad Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM112",
+     "title": "Islamic Studies",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "teacher": "Dr. Zainab Sadiq",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-1B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 600,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 600,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 690,
+     "room": "CL-8 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM104",
+     "title": "Functional English",
+     "start": 510,
+     "end": 690,
+     "room": "G-08 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 630,
+     "end": 750,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 630,
+     "end": 750,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 510,
+     "end": 690,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 690,
+     "end": 870,
+     "room": "CL-8 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "start": 690,
+     "end": 780,
+     "room": "Seminar",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "Ms. Ayesha Hussain",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Mr. Muzafar Iqbal",
+     "lab": "Anayat Ullah"
+    },
+    {
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "teacher": "Mr. Attiq ur Rehman (VF)",
+     "lab": null
+    },
+    {
+     "code": "HUM104",
+     "title": "Functional English",
+     "teacher": "Mr. Ali Naqi (VF)",
+     "lab": null
+    },
+    {
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "teacher": "Dr. Fawad Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM112",
+     "title": "Islamic Studies",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "teacher": "Dr. Zainab Sadiq",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-1",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 510,
+     "end": 600,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 510,
+     "end": 690,
+     "room": "CL-7 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 510,
+     "end": 630,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 510,
+     "end": 630,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "HUM104",
+     "title": "Functional English",
+     "start": 510,
+     "end": 690,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 600,
+     "end": 690,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 870,
+     "room": "CL-7 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 780,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 780,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "start": 720,
+     "end": 840,
+     "room": "Seminar",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "Ms. Hilal Jan",
+     "lab": "Ms. Sana Nasir"
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Mr. Muzafar Iqbal",
+     "lab": "TA"
+    },
+    {
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "teacher": "Mr. Attiq ur Rehman (VF)",
+     "lab": null
+    },
+    {
+     "code": "HUM104",
+     "title": "Functional English",
+     "teacher": "Mr. Ali Naqi (VF)",
+     "lab": null
+    },
+    {
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "teacher": "Dr. Iffat Jabeen",
+     "lab": null
+    },
+    {
+     "code": "HUM112",
+     "title": "Islamic Studies",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "teacher": "Dr. Zainab Sadiq",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-1",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 600,
+     "room": "110 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 600,
+     "room": "110 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 690,
+     "end": 780,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 510,
+     "end": 630,
+     "room": "111 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "HUM104",
+     "title": "Functional English",
+     "start": 510,
+     "end": 690,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 630,
+     "end": 750,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 690,
+     "end": 870,
+     "room": "CL-6 (AB-2 Ground Floor)",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 780,
+     "end": 870,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 690,
+     "end": 870,
+     "room": "CL-5 (AB-2 Ground Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "start": 720,
+     "end": 840,
+     "room": "Seminar",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "Mr. Umar Iqbal",
+     "lab": "Mr. Umar Iqbal"
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Prof. Dr. M. Manzoor Illahi Tamimy",
+     "lab": "Prof. Dr. M. Manzoor Illahi Tamimy"
+    },
+    {
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "teacher": "Ms. Shazia Mehboob (VF)",
+     "lab": null
+    },
+    {
+     "code": "HUM104",
+     "title": "Functional English",
+     "teacher": "Mr. Ali Naqi (VF)",
+     "lab": null
+    },
+    {
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "teacher": "Dr. Iffat Jabeen",
+     "lab": null
+    },
+    {
+     "code": "HUM112",
+     "title": "Islamic Studies",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "teacher": "Dr. Zainab Sadiq",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-1",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 510,
+     "end": 600,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 690,
+     "room": "CL-8 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 600,
+     "end": 690,
+     "room": "107 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 600,
+     "end": 690,
+     "room": "107 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "HUM104",
+     "title": "Functional English",
+     "start": 510,
+     "end": 690,
+     "room": "G-06 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 600,
+     "end": 690,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 690,
+     "end": 870,
+     "room": "CL-8 (AB-2 First Floor)",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 750,
+     "end": 870,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 750,
+     "end": 870,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "start": 720,
+     "end": 840,
+     "room": "Seminar",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "Mr. Waqas Ali",
+     "lab": "Mr. Waqas Ali"
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Mr. Rizwan Rashid",
+     "lab": "TA"
+    },
+    {
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "teacher": "Ms. Shazia Mehboob (VF)",
+     "lab": null
+    },
+    {
+     "code": "HUM104",
+     "title": "Functional English",
+     "teacher": "Mr. Ali Naqi (VF)",
+     "lab": null
+    },
+    {
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "teacher": "Dr. Iffat Jabeen",
+     "lab": null
+    },
+    {
+     "code": "HUM112",
+     "title": "Islamic Studies",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "teacher": "Dr. Zainab Sadiq",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-1",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 600,
+     "end": 690,
+     "room": "107 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 600,
+     "end": 690,
+     "room": "107 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 690,
+     "end": 780,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "start": 510,
+     "end": 690,
+     "room": "CL-11 (AB-2 Third Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM104",
+     "title": "Functional English",
+     "start": 510,
+     "end": 690,
+     "room": "G-06 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 750,
+     "end": 870,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "start": 750,
+     "end": 870,
+     "room": "106 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "start": 780,
+     "end": 870,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "start": 690,
+     "end": 870,
+     "room": "CL-11 (AB-2 Third Floor)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "start": 720,
+     "end": 840,
+     "room": "Seminar",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "Haseena Kainat",
+     "lab": "Asma Khalid Butt"
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Ms. Asma Khalid Butt",
+     "lab": "TA"
+    },
+    {
+     "code": "HUM222",
+     "title": "Fundamentals of International Relations",
+     "teacher": "Mr. Attiq ur Rehman (VF)",
+     "lab": null
+    },
+    {
+     "code": "HUM104",
+     "title": "Functional English",
+     "teacher": "Mr. Ali Naqi (VF)",
+     "lab": null
+    },
+    {
+     "code": "MTH091",
+     "title": "Pre-Calculus I",
+     "teacher": "Dr. Iffat Jabeen",
+     "lab": null
+    },
+    {
+     "code": "HUM112",
+     "title": "Islamic Studies",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM161",
+     "title": "Fehm ul Quran- I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-2A",
+   "capacity": 106,
+   "sessions": [
+    {
+     "day": 3,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 780,
+     "end": 870,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 690,
+     "end": 780,
+     "room": "110 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 510,
+     "end": 630,
+     "room": "CL-10 (Class)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "start": 510,
+     "end": 690,
+     "room": "207 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 870,
+     "end": 960,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 630,
+     "end": 780,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 690,
+     "end": 780,
+     "room": "110 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 960,
+     "end": 1050,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "start": 870,
+     "end": 960,
+     "room": "Seminar",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 780,
+     "end": 870,
+     "room": "110 (AB-2)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Ms. Sajida Kalsoom",
+     "lab": "Ms. Sajida Kalsoom"
+    },
+    {
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "teacher": "Dr. Maryam Mehmood",
+     "lab": "Dr. Maryam Mehmood"
+    },
+    {
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "teacher": "Mr. Haseeb ur Rehman",
+     "lab": null
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Dr. Maria Farooq",
+     "lab": null
+    },
+    {
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "teacher": "Dr. Tariq Hussain",
+     "lab": null
+    },
+    {
+     "code": "HUM120",
+     "title": "Expository Writing",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-2B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 4,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 510,
+     "end": 600,
+     "room": "CL-8 (Class)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "start": 510,
+     "end": 690,
+     "room": "207 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 750,
+     "end": 870,
+     "room": "111 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 870,
+     "end": 960,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 600,
+     "end": 780,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 690,
+     "end": 780,
+     "room": "111 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 960,
+     "end": 1050,
+     "room": "107 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "start": 870,
+     "end": 960,
+     "room": "Seminar",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "111 (AB-2)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Dr. Yasir Munir",
+     "lab": "Ms. Sajida Kalsoom"
+    },
+    {
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "teacher": "Dr. Maryam Mehmood",
+     "lab": "Dr. Maryam Mehmood"
+    },
+    {
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "teacher": "Mr. Haseeb ur Rehman",
+     "lab": null
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Dr. Maria Farooq",
+     "lab": null
+    },
+    {
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "teacher": "Dr. Tariq Hussain",
+     "lab": null
+    },
+    {
+     "code": "HUM120",
+     "title": "Expository Writing",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-2",
+   "capacity": 60,
+   "sessions": [
+    {
+     "day": 2,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 870,
+     "end": 960,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 870,
+     "end": 960,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 870,
+     "end": 960,
+     "room": "G08 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 510,
+     "end": 630,
+     "room": "CL-14 (Class)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 510,
+     "end": 690,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 960,
+     "end": 1050,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 960,
+     "end": 1050,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 960,
+     "end": 1050,
+     "room": "G08 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 630,
+     "end": 780,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "start": 690,
+     "end": 870,
+     "room": "207 (AB-1)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Mr. Muzafar Iqbal",
+     "lab": "TA"
+    },
+    {
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "teacher": "Dr. Farhan Haq",
+     "lab": "Dr. Farhan Haq"
+    },
+    {
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "teacher": "Dr. Saira Beg",
+     "lab": null
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Mr. Mehmood-ul Hassan",
+     "lab": null
+    },
+    {
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "teacher": "Dr. Tariq Hussain",
+     "lab": null
+    },
+    {
+     "code": "HUM120",
+     "title": "Expository Writing",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "teacher": "Friday (1430 - 1600)",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-2",
+   "capacity": 59,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 750,
+     "end": 870,
+     "room": "G07 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "start": 510,
+     "end": 690,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 510,
+     "end": 600,
+     "room": "G06 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 510,
+     "end": 600,
+     "room": "G06 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 510,
+     "end": 600,
+     "room": "212 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 690,
+     "end": 870,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 600,
+     "end": 690,
+     "room": "G06 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 600,
+     "end": 690,
+     "room": "G06 ( AB-2 )",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 600,
+     "end": 690,
+     "room": "212 ( AB-2 )",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Ms. Sajida Kalsoom",
+     "lab": "Ms. Sajida Kalsoom"
+    },
+    {
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "teacher": "Dr. Hassan Mehboob",
+     "lab": "Dr. Hassan Mehboob"
+    },
+    {
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "teacher": "Dr. Sheneela Naz",
+     "lab": null
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Mr. Mehmood-ul Hassan",
+     "lab": null
+    },
+    {
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "teacher": "Dr. Zahoor Shah",
+     "lab": null
+    },
+    {
+     "code": "HUM120",
+     "title": "Expository Writing",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "teacher": "Friday (1430 - 1600)",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-2",
+   "capacity": 45,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 690,
+     "end": 780,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "start": 510,
+     "end": 690,
+     "room": "G05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 690,
+     "end": 780,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 690,
+     "end": 780,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 660,
+     "end": 780,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 690,
+     "end": 780,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 780,
+     "end": 870,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Mr. Rizwan Rashid",
+     "lab": "Mr. Rizwan Rashid"
+    },
+    {
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "teacher": "Prof. Dr. Muhammad Sajjad",
+     "lab": "Prof. Dr. Muhammad Sajjad"
+    },
+    {
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "teacher": "Dr. Saira Beg",
+     "lab": null
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Saira Ali Husnain",
+     "lab": null
+    },
+    {
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "teacher": "Dr. Zahoor Shah",
+     "lab": null
+    },
+    {
+     "code": "HUM120",
+     "title": "Expository Writing",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "teacher": "Dr. Ume Farwa",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-2",
+   "capacity": 48,
+   "sessions": [
+    {
+     "day": 2,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 780,
+     "end": 870,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 630,
+     "end": 750,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "start": 870,
+     "end": 960,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 510,
+     "end": 600,
+     "room": "209",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "start": 510,
+     "end": 690,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-14 (AB-2) 3rd Floor",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "108",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 960,
+     "end": 1050,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "start": 600,
+     "end": 690,
+     "room": "209",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "start": 690,
+     "end": 870,
+     "room": "207 (AB-1)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Dr. Yasir Munir",
+     "lab": "TA"
+    },
+    {
+     "code": "BIO310",
+     "title": "Introduction to Bioinformatics",
+     "teacher": "Dr. Hassan Mehboob",
+     "lab": "Dr. Hassan Mehboob"
+    },
+    {
+     "code": "CSC102",
+     "title": "Discrete Structures",
+     "teacher": "Dr. Sheneela Naz",
+     "lab": null
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Mehak",
+     "lab": null
+    },
+    {
+     "code": "MTH092",
+     "title": "Pre-Calculus II",
+     "teacher": "Dr. Tariq Hussain",
+     "lab": null
+    },
+    {
+     "code": "HUM120",
+     "title": "Expository Writing",
+     "teacher": "HYBRID",
+     "lab": null
+    },
+    {
+     "code": "HUM162",
+     "title": "Fehm-e-Quran II",
+     "teacher": "Dr. Ume Farwa",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-3A",
+   "capacity": 99,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 510,
+     "end": 690,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 510,
+     "end": 690,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 510,
+     "end": 630,
+     "room": "B-09 (AB-3)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 690,
+     "end": 780,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 690,
+     "end": 780,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 780,
+     "end": 870,
+     "room": "G-05",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "teacher": "Tahir Khan",
+     "lab": "Tahir Khan"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Dr. Inayat ur Rehman",
+     "lab": "Dr. Inayat ur Rehman"
+    },
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Dr. Rubina Adnan",
+     "lab": "Dr. Rubina Adnan"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Mr. Anwar Shaukat",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Dr. Shagufta Yasmin",
+     "lab": null
+    },
+    {
+     "code": "HUM141",
+     "title": "Seerah of Holy Prophet S.A.W.",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-3B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 510,
+     "end": 630,
+     "room": "111 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 510,
+     "end": 690,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 510,
+     "end": 690,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 690,
+     "end": 780,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 690,
+     "end": 780,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 780,
+     "end": 870,
+     "room": "G-05",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "teacher": "Dr. Rizwan Azam",
+     "lab": "Dr. Rizwan Azam"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Dr. Inayat ur Rehman",
+     "lab": "Dr. Inayat ur Rehman"
+    },
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Dr. Rubina Adnan",
+     "lab": "Dr. Rubina Adnan"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Mr. Anwar Shaukat",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Prof. Dr. Zahid Ahmad",
+     "lab": null
+    },
+    {
+     "code": "HUM141",
+     "title": "Seerah of Holy Prophet S.A.W.",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-3A",
+   "capacity": 100,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 510,
+     "end": 600,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 510,
+     "end": 690,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Lagic Design",
+     "start": 510,
+     "end": 690,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Lagic Design",
+     "start": 630,
+     "end": 750,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 690,
+     "end": 780,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 690,
+     "end": 780,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 780,
+     "end": 870,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "211",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Mohammad Harris",
+     "lab": "Mohammad Harris"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Mr. Zahid Anwar",
+     "lab": "Mr. Zahid Anwar"
+    },
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Lagic Design",
+     "teacher": "Prof. Dr. Ahmed Naseem Alvi",
+     "lab": "Mr. Muhammad Bilal Qasim"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Ms. Lailma Javed",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Dr. Shagufta Yasmin",
+     "lab": null
+    },
+    {
+     "code": "HUM101",
+     "title": "Understanding Quran",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-3B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 510,
+     "end": 600,
+     "room": "108",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 690,
+     "end": 780,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 690,
+     "end": 780,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 510,
+     "end": 690,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 630,
+     "end": 750,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 780,
+     "end": 870,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "112",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "112",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "112",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Ms. Saadia Maryam",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Mr. Atique Ahmed Zafar",
+     "lab": "Mr. Zahid Anwar"
+    },
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "teacher": "Ch Afaq",
+     "lab": "Ch Afaq"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Ms. Lailma Javed",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Prof. Dr. Shumaila Javeed",
+     "lab": null
+    },
+    {
+     "code": "HUM101",
+     "title": "Understanding Quran",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-3",
+   "capacity": 55,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 690,
+     "end": 780,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 690,
+     "end": 780,
+     "room": "G-06 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 690,
+     "end": 780,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 510,
+     "end": 600,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 780,
+     "end": 870,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "G-06 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 630,
+     "end": 750,
+     "room": "106 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 870,
+     "end": 1050,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 780,
+     "end": 870,
+     "room": "110 (AB-2)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Mr. Muhammad Haris",
+     "lab": "Mr. Muhammad Haris"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Dr. Samera Batool",
+     "lab": "TA"
+    },
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "teacher": "Tahir Khan",
+     "lab": "Dr. Bilal Tariq Malik"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Dr. Javed iqbal",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Dr. Sajjad Khan",
+     "lab": null
+    },
+    {
+     "code": "HUM101",
+     "title": "Understanding Quran",
+     "teacher": "0",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-3",
+   "capacity": 43,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 600,
+     "end": 690,
+     "room": "108",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 510,
+     "end": 600,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 690,
+     "end": 870,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "DSC293",
+     "title": "Data Science Fundamentals",
+     "start": 690,
+     "end": 870,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 510,
+     "end": 630,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 690,
+     "end": 780,
+     "room": "108",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 600,
+     "end": 690,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 780,
+     "end": 870,
+     "room": "108",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 780,
+     "end": 870,
+     "room": "206",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 870,
+     "end": 1050,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "DSC293",
+     "title": "Data Science Fundamentals",
+     "start": 660,
+     "end": 780,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Dr. Nusrat Shaheen",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Atique Ahmed Zafar",
+     "lab": "Jamal LAMARANA JALLOW"
+    },
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "teacher": "Prof. Dr. Ahmed Naseem Alvi",
+     "lab": "Mr. Muhammad Ali"
+    },
+    {
+     "code": "DSC293",
+     "title": "Data Science Fundamentals",
+     "teacher": "Dr. Javed Iqbal",
+     "lab": "Dr. Javed Iqbal"
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Dr. Fawad Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM101",
+     "title": "Understanding Quran",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-3",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 690,
+     "end": 870,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 690,
+     "end": 780,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 510,
+     "end": 630,
+     "room": "CL-6",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 870,
+     "end": 960,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 870,
+     "end": 960,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 870,
+     "end": 960,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 780,
+     "end": 870,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 630,
+     "end": 780,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "start": 960,
+     "end": 1050,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 960,
+     "end": 1050,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC211",
+     "title": "Data Structures",
+     "start": 960,
+     "end": 1050,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC270",
+     "title": "Database Systems",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-5",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC270",
+     "title": "Database Systems",
+     "teacher": "Ms. Saadia Maryam",
+     "lab": "Ms. Saadia Maryam"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Mr. Atique Ahmed Zafar",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC232",
+     "title": "Information Security",
+     "teacher": "Ms. Haseena Kainat",
+     "lab": "Dr. Tehsin Kanwal"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Mr. Anwar Shaukat",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "Dr. Zahoor Shah",
+     "lab": null
+    },
+    {
+     "code": "HUM141",
+     "title": "Seerah of Holy Prophet S.A.W.",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-4A",
+   "capacity": 99,
+   "sessions": [
+    {
+     "day": 3,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 510,
+     "end": 630,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC316",
+     "title": "Advanced Database Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "start": 510,
+     "end": 630,
+     "room": "G-08 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 690,
+     "end": 870,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 750,
+     "end": 870,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC316",
+     "title": "Advanced Database Systems",
+     "start": 630,
+     "end": 750,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 930,
+     "end": 1050,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 870,
+     "end": 960,
+     "room": "B-10",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 690,
+     "end": 780,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-10",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC316",
+     "title": "Advanced Database Systems",
+     "teacher": "Dr. Basit Raza",
+     "lab": "Dr. Basit Raza"
+    },
+    {
+     "code": "CSC232",
+     "title": "Information Security",
+     "teacher": "Ms. Haseena Kainat",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "teacher": "Mr. Umar Nauman",
+     "lab": "Dr. Rasool Bukhsh"
+    },
+    {
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "teacher": "Mr. Omer Vikas",
+     "lab": "Mr. Omer Vikas"
+    },
+    {
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "teacher": "Mr. Umar Sheraz",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Dr. Aamna Nazir",
+     "lab": null
+    },
+    {
+     "code": "HUM113",
+     "title": "Ideology and Constitution of Pakistan",
+     "teacher": "HYBRID",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-4B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC316",
+     "title": "Advanced Database Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC316",
+     "title": "Advanced Database Systems",
+     "start": 510,
+     "end": 630,
+     "room": "109 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 510,
+     "end": 600,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "start": 510,
+     "end": 630,
+     "room": "G-08 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 510,
+     "end": 690,
+     "room": "CL-08",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 630,
+     "end": 750,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 930,
+     "end": 1050,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 750,
+     "end": 870,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 690,
+     "end": 780,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 690,
+     "end": 870,
+     "room": "CL-08",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC316",
+     "title": "Advanced Database Systems",
+     "teacher": "Dr. Basit Raza",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC232",
+     "title": "Information Security",
+     "teacher": "Ms. Haseena Kainat",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "teacher": "Dr. Rasool Bukhsh",
+     "lab": "Dr. Rasool Bukhsh"
+    },
+    {
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "teacher": "Mr. Omer Vikas",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "teacher": "Mr. Umar Sheraz",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Ms. Lubna Waqar",
+     "lab": null
+    },
+    {
+     "code": "HUM113",
+     "title": "Ideology and Constitution of Pakistan",
+     "teacher": "HYBRID",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-4",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 690,
+     "end": 870,
+     "room": "CL-15",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 510,
+     "end": 690,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 510,
+     "end": 630,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 510,
+     "end": 600,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 510,
+     "end": 600,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-15",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 750,
+     "end": 870,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 630,
+     "end": 750,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSE305",
+     "title": "Software Requirement Engineering",
+     "start": 600,
+     "end": 780,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "start": 660,
+     "end": 780,
+     "room": "207",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC232",
+     "title": "Information Security",
+     "teacher": "Ms. Sara Ali",
+     "lab": "New faculty 04"
+    },
+    {
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "teacher": "Mr. Waqas Ali",
+     "lab": "Mr. Waqas Ali"
+    },
+    {
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "teacher": "Mr. Khurram Iqbal",
+     "lab": "TA"
+    },
+    {
+     "code": "CSE305",
+     "title": "Software Requirement Engineering",
+     "teacher": "Mr. Atique Ahmed Zafar",
+     "lab": null
+    },
+    {
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "teacher": "Ms. Sana Nasir",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Syed Ali Taqi",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-4",
+   "capacity": 52,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 510,
+     "end": 690,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 510,
+     "end": 630,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 510,
+     "end": 600,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 510,
+     "end": 630,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 690,
+     "end": 870,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 630,
+     "end": 750,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 600,
+     "end": 690,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 660,
+     "end": 780,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 690,
+     "end": 870,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "start": 750,
+     "end": 870,
+     "room": "111",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC232",
+     "title": "Information Security",
+     "teacher": "Ms. Haseena Kainat",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "teacher": "Mr. Umar Nauman",
+     "lab": "Mr. Umar Nauman"
+    },
+    {
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "teacher": "Dr. Usman Yaseen",
+     "lab": "Dr. Usman Yaseen"
+    },
+    {
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "teacher": "Mr. Khurram Iqbal",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "teacher": "Mr. Umar Sheraz",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Ms. Mudassirah Bibi",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-4",
+   "capacity": 40,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "start": 510,
+     "end": 630,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 510,
+     "end": 600,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "DSC306",
+     "title": "Data Mining",
+     "start": 510,
+     "end": 630,
+     "room": "CL-12",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 510,
+     "end": 630,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 510,
+     "end": 630,
+     "room": "CL-11",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "DSC306",
+     "title": "Data Mining",
+     "start": 630,
+     "end": 750,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 600,
+     "end": 690,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 630,
+     "end": 750,
+     "room": "CL-12",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 630,
+     "end": 780,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 750,
+     "end": 870,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 750,
+     "end": 870,
+     "room": "CL-12",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "DSC306",
+     "title": "Data Mining",
+     "teacher": "Dr. Mariam Akbar",
+     "lab": "Dr. Mariam Akbar"
+    },
+    {
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "teacher": "Ms. Farah Saeed",
+     "lab": "Ms. Farah Saeed"
+    },
+    {
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "teacher": "Mr. Khurram Iqbal",
+     "lab": "Mr. Khurram Iqbal"
+    },
+    {
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "teacher": "Ms. Shafaq Rasheed",
+     "lab": "Naima Javed"
+    },
+    {
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "teacher": "Mr. Omer Vikas",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Ms. Mudassirah Bibi",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-4",
+   "capacity": 49,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "start": 510,
+     "end": 630,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 510,
+     "end": 690,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CYC205",
+     "title": "Introduction to Cyber Security",
+     "start": 510,
+     "end": 630,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 630,
+     "end": 750,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "start": 510,
+     "end": 630,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 510,
+     "end": 690,
+     "room": "CL-4",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 690,
+     "end": 870,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 630,
+     "end": 750,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "start": 870,
+     "end": 1050,
+     "room": "DLD-Lab (311)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "start": 660,
+     "end": 780,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CYC205",
+     "title": "Introduction to Cyber Security",
+     "start": 690,
+     "end": 870,
+     "room": "CL-4",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "teacher": "Ms. Shafaq Rasheed",
+     "lab": "Mr. Muhammad Ahsan"
+    },
+    {
+     "code": "CSC262",
+     "title": "Artificial Intelligence",
+     "teacher": "Ms. Farah Saeed",
+     "lab": "Ms. Farah Saeed"
+    },
+    {
+     "code": "CSC417",
+     "title": "E-Commerce and Digital Marketing",
+     "teacher": "Saadia Maryam",
+     "lab": "TA"
+    },
+    {
+     "code": "CYC205",
+     "title": "Introduction to Cyber Security",
+     "teacher": "Dr. Tehsin Kanwal",
+     "lab": "Dr. Tehsin Kanwal"
+    },
+    {
+     "code": "EEE240",
+     "title": "Fundamentals of Digital Logic Design",
+     "teacher": "Dr. Irfan Latif",
+     "lab": "Dr. Irfan Latif"
+    },
+    {
+     "code": "CSC210",
+     "title": "Professional Practices",
+     "teacher": "Mr. Omer Vikas",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-5A",
+   "capacity": 103,
+   "sessions": [
+    {
+     "day": 2,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 690,
+     "end": 870,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 690,
+     "end": 870,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 750,
+     "end": 870,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 630,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 510,
+     "end": 600,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 870,
+     "end": 960,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 600,
+     "end": 690,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 960,
+     "end": 1050,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 660,
+     "end": 780,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 750,
+     "end": 870,
+     "room": "106",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "teacher": "Mr. Taimur Shahzad",
+     "lab": "Mr. Taimur Shahzad"
+    },
+    {
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "teacher": "Mr. Saif Ullah Ijaz",
+     "lab": "Mr. Saif Ullah Ijaz"
+    },
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Ms. Zahida Walayat",
+     "lab": "Jamal LAMARANA JALLOW"
+    },
+    {
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "teacher": "Mr. Umar Nauman",
+     "lab": "Dr. Gulmina Rextin"
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Prof. Dr. Bilal Ashraf",
+     "lab": null
+    },
+    {
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "teacher": "Ms. Samiya Abdul Wahid",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-5B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 3,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 510,
+     "end": 690,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 600,
+     "end": 690,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 510,
+     "end": 630,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 780,
+     "end": 870,
+     "room": "105",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 690,
+     "end": 870,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 780,
+     "end": 900,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 660,
+     "end": 780,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 690,
+     "end": 780,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 900,
+     "end": 1020,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 780,
+     "end": 870,
+     "room": "107",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "teacher": "Mr. Taimur Shahzad",
+     "lab": "Mr. Taimur Shahzad"
+    },
+    {
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "teacher": "Mr. Saif Ullah Ijaz",
+     "lab": "Mr. Saif Ullah Ijaz"
+    },
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Ms. Zahida Walayat",
+     "lab": "Ms. Zahida Walayat"
+    },
+    {
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "teacher": "Dr. Gulmina Rextin",
+     "lab": "Dr. Umar Nauman"
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Prof. Dr. Bilal Ashraf",
+     "lab": null
+    },
+    {
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "teacher": "Mr. Tanveer Ahmed",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-5A",
+   "capacity": 80,
+   "sessions": [
+    {
+     "day": 5,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 630,
+     "room": "105",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 870,
+     "end": 960,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSE303",
+     "title": "Software Design and Architecture",
+     "start": 870,
+     "end": 960,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 870,
+     "end": 960,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 660,
+     "end": 780,
+     "room": "105",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 690,
+     "end": 870,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 930,
+     "end": 1050,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 960,
+     "end": 1050,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSE303",
+     "title": "Software Design and Architecture",
+     "start": 960,
+     "end": 1050,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 960,
+     "end": 1050,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-5",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Dr. Memoona Malik",
+     "lab": "Dr. Memoona Malik"
+    },
+    {
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "teacher": "Mr. Rashid Mehmood",
+     "lab": "Mr. Rashid Mehmood"
+    },
+    {
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "teacher": "Mr. Saif Ullah Ijaz",
+     "lab": "Maham Kashif"
+    },
+    {
+     "code": "CSE303",
+     "title": "Software Design and Architecture",
+     "teacher": "Dr. Iftikhar Azim Niaz",
+     "lab": null
+    },
+    {
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "teacher": "Ms. Hilal Jan",
+     "lab": null
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Prof. Dr. Fahad Munir Abbasi",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-5B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 630,
+     "room": "G05",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 510,
+     "end": 630,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "start": 690,
+     "end": 870,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 870,
+     "end": 960,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSE303",
+     "title": "Software Design and Architecture",
+     "start": 870,
+     "end": 960,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 870,
+     "end": 960,
+     "room": "112",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 660,
+     "end": 780,
+     "room": "G05",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 960,
+     "end": 1050,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSE303",
+     "title": "Software Design and Architecture",
+     "start": 960,
+     "end": 1050,
+     "room": "107 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 960,
+     "end": 1050,
+     "room": "112",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Hafiza Sundas",
+     "lab": "Dr. Memoona Malik"
+    },
+    {
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly Language",
+     "teacher": "Mr. Rashid Mehmood",
+     "lab": "Mr. Rashid Mehmood"
+    },
+    {
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "teacher": "Mr. Haseeb ur Rehman",
+     "lab": "Mr. Umar Iqbal"
+    },
+    {
+     "code": "CSE303",
+     "title": "Software Design and Architecture",
+     "teacher": "Dr. Iftikhar Azim Niaz",
+     "lab": null
+    },
+    {
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "teacher": "Ms. Hilal Jan",
+     "lab": null
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Syeda Faiza Raees (VF)",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-5",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 4,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 750,
+     "end": 870,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "AIC341",
+     "title": "Introduction to Computer Vision",
+     "start": 510,
+     "end": 630,
+     "room": "CL-5",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "AIC270",
+     "title": "Programming for Artificial Intelligence",
+     "start": 510,
+     "end": 690,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 870,
+     "end": 960,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 810,
+     "end": 930,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 870,
+     "end": 960,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "AIC341",
+     "title": "Introduction to Computer Vision",
+     "start": 630,
+     "end": 780,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 960,
+     "end": 1050,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "AIC270",
+     "title": "Programming for Artificial Intelligence",
+     "start": 930,
+     "end": 1050,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 960,
+     "end": 1050,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 690,
+     "end": 870,
+     "room": "CL-6",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Dr. Memoona Malik",
+     "lab": "Dr. Memoona Malik"
+    },
+    {
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "teacher": "Mr. Amir Shabir Pare",
+     "lab": "Mr. Amir Shabir Pare"
+    },
+    {
+     "code": "AIC341",
+     "title": "Introduction to Computer Vision",
+     "teacher": "Ms. Maheen Gul",
+     "lab": "Hafiza Sundas"
+    },
+    {
+     "code": "AIC270",
+     "title": "Programming for Artificial Intelligence",
+     "teacher": "Dr. Rasool Bukhsh",
+     "lab": "Dr. Rasool Bukhsh"
+    },
+    {
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "teacher": "Tanveer Ahmed",
+     "lab": null
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Dr. Usman Ali",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-5",
+   "capacity": 40,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 510,
+     "end": 690,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 690,
+     "room": "CL-8",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 510,
+     "end": 630,
+     "room": "105",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 690,
+     "end": 870,
+     "room": "CL-5",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 870,
+     "end": 960,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 690,
+     "end": 780,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "start": 630,
+     "end": 750,
+     "room": "105",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "DSC300",
+     "title": "Statistical Methods in Data Science",
+     "start": 870,
+     "end": 960,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 960,
+     "end": 1050,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 780,
+     "end": 870,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC232",
+     "title": "Information Security",
+     "start": 750,
+     "end": 870,
+     "room": "105",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "DSC300",
+     "title": "Statistical Methods in Data Science",
+     "start": 960,
+     "end": 1050,
+     "room": "111",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Ms. Zahida Walayat",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC336",
+     "title": "Web Technologies",
+     "teacher": "Mr. Haseeb ur Rehman",
+     "lab": "Mr. Haseeb ur Rehman"
+    },
+    {
+     "code": "CSC232",
+     "title": "Information Security",
+     "teacher": "Ms. Ayesha Hussain",
+     "lab": "Ms. Ayesha Hussain"
+    },
+    {
+     "code": "DSC300",
+     "title": "Statistical Methods in Data Science",
+     "teacher": "Dr. Basharat Mehmood (VF)",
+     "lab": null
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Dr. Uzair Iqbal Junjua",
+     "lab": null
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Dr. Manshoor Ahmed",
+     "lab": null
+    },
+    {
+     "code": "HUM101",
+     "title": "Understandig Quran",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-5",
+   "capacity": 48,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 510,
+     "end": 600,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CYC303",
+     "title": "Digital Forensics",
+     "start": 510,
+     "end": 630,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CYC303",
+     "title": "Digital Forensics",
+     "start": 510,
+     "end": 690,
+     "room": "CL-13",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 750,
+     "end": 870,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 510,
+     "end": 600,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CYC350",
+     "title": "Topics in Cyber Security I (Web Technologies)",
+     "start": 600,
+     "end": 690,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CYC365",
+     "title": "Network Security",
+     "start": 630,
+     "end": 750,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "start": 600,
+     "end": 690,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CYC365",
+     "title": "Network Security",
+     "start": 690,
+     "end": 870,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "start": 780,
+     "end": 870,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-13",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CYC350",
+     "title": "Topics in Cyber Security I (Web Technologies)",
+     "start": 690,
+     "end": 780,
+     "room": "110",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC323",
+     "title": "Operating Systems",
+     "teacher": "Hafiza Sundas",
+     "lab": "Hafiza Sundas"
+    },
+    {
+     "code": "CYC303",
+     "title": "Digital Forensics",
+     "teacher": "Dr. Tehsin Kanwal",
+     "lab": "Dr. Tehsin Kanwal"
+    },
+    {
+     "code": "CYC365",
+     "title": "Network Security",
+     "teacher": "Dr. Farhana Jabeen",
+     "lab": "Dr. Farhana Jabeen"
+    },
+    {
+     "code": "CYC350",
+     "title": "Topics in Cyber Security I (Web Technologies)",
+     "teacher": "Mr. Muhammad Rashid Mukhtar",
+     "lab": null
+    },
+    {
+     "code": "CSC301",
+     "title": "Design and Analysis of Algorithms",
+     "teacher": "Hilal Jaan",
+     "lab": null
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "Dr. Manshoor Ahmed",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-6AB",
+   "capacity": 76,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 690,
+     "end": 870,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC312",
+     "title": "Introduction to Computer Vision",
+     "start": 750,
+     "end": 870,
+     "room": "G07 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 750,
+     "end": 870,
+     "room": "G08 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 510,
+     "end": 630,
+     "room": "G06 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 510,
+     "end": 690,
+     "room": "206 (AB-1)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC312",
+     "title": "Introduction to Computer Vision",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-12",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-12",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 660,
+     "end": 780,
+     "room": "G06 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC312",
+     "title": "Theory of Automata",
+     "start": 690,
+     "end": 870,
+     "room": "206 (AB-1)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "teacher": "Sara Ali",
+     "lab": "Ms. Saadia Maryam"
+    },
+    {
+     "code": "CSC312",
+     "title": "Introduction to Computer Vision",
+     "teacher": "Dr. Tahir Mustafa Madni",
+     "lab": "Hafiza Sundas"
+    },
+    {
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "teacher": "Mr. Adnan Karamat",
+     "lab": "Mr. Adnan Karamat"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": "Mr. Muhammad Rashid Mukhtar",
+     "lab": "Mr. Umar Iqbal"
+    },
+    {
+     "code": "CSC312",
+     "title": "Theory of Automata",
+     "teacher": "Mr. Salman Aslam",
+     "lab": null
+    },
+    {
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "teacher": "Prof. Dr. Shams ul Islam",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-6B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 510,
+     "end": 690,
+     "room": "CL-13",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC312",
+     "title": "Introduction to Computer Vision",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-7",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "teacher": null,
+     "lab": "TA"
+    },
+    {
+     "code": "CSC312",
+     "title": "Introduction to Computer Vision",
+     "teacher": null,
+     "lab": "Dr. Tahir Mustafa Madni"
+    },
+    {
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "teacher": null,
+     "lab": "Mr. Adnan Karamat"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": null,
+     "lab": "Mr. Umar Iqbal"
+    }
+   ]
+  },
+  {
+   "class": "BSE-6",
+   "capacity": 52,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 510,
+     "end": 630,
+     "room": "B-09 (AB-3)",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 510,
+     "end": 630,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "start": 630,
+     "end": 750,
+     "room": "G08",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 510,
+     "end": 600,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 630,
+     "end": 750,
+     "room": "B-09 (AB-3)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 750,
+     "end": 870,
+     "room": "G08",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 600,
+     "end": 660,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-11",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "teacher": "Dr. Mariam Akbar",
+     "lab": "Mr. Muhammad Ahsan"
+    },
+    {
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "teacher": "Dr. Iftikhar Azim Niaz",
+     "lab": "Dr. Tehseen Riaz Abbasi"
+    },
+    {
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "teacher": "Ms. Sara Ali",
+     "lab": "Ms. Sara Ali"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": "Mr. Amir Shabir Pare",
+     "lab": "Mr. Amir Shabir Pare"
+    },
+    {
+     "code": "AIC354",
+     "title": "Machine Learning Fundamentals",
+     "teacher": "Ms. Asma Khalid Butt",
+     "lab": "Anayat Ullah"
+    },
+    {
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "teacher": "Dr. Nadia Wajid",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-6",
+   "capacity": 50,
+   "sessions": [
+    {
+     "day": 2,
+     "code": "AIC380",
+     "title": "Artificial Neural Network and Deep Learning",
+     "start": 510,
+     "end": 630,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 510,
+     "end": 600,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "AIC372",
+     "title": "Knowledge representation and reasoning",
+     "start": 510,
+     "end": 600,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 510,
+     "end": 630,
+     "room": "CL-7",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 630,
+     "end": 750,
+     "room": "G-07",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "AIC372",
+     "title": "Knowledge representation and reasoning",
+     "start": 600,
+     "end": 690,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 600,
+     "end": 690,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 630,
+     "end": 780,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 750,
+     "end": 870,
+     "room": "208 (AB-2)",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "AIC380",
+     "title": "Artificial Neural Network and Deep Learning",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-18 (Phy. Dept)",
+     "lab": true
+    },
+    {
+     "day": 6,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-6",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "teacher": "Ms. Shafaq Rasheed",
+     "lab": "Mr. Muhammad Ahsan"
+    },
+    {
+     "code": "AIC372",
+     "title": "Knowledge representation and reasoning",
+     "teacher": "Dr. Malik Ahmad Kamran",
+     "lab": null
+    },
+    {
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "teacher": "Mr.Shujaat Hussain (VF)",
+     "lab": "Mr.Shujaat Hussain (VF)"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": "Ms. Saadia Maqbool",
+     "lab": "Ms. Saadia Maqbool"
+    },
+    {
+     "code": "AIC380",
+     "title": "Artificial Neural Network and Deep Learning",
+     "teacher": "Dr. Zobia Rehman",
+     "lab": "Naima Javed"
+    },
+    {
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "teacher": "Dr. Iffat Jabeen",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-6",
+   "capacity": 47,
+   "sessions": [
+    {
+     "day": 4,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 510,
+     "end": 630,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "DSC327",
+     "title": "Data Visualization Techniques",
+     "start": 510,
+     "end": 630,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "DSC327",
+     "title": "Data Visualization Techniques",
+     "start": 510,
+     "end": 690,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "DSC354",
+     "title": "Data Warehousing and Business Intelligence",
+     "start": 630,
+     "end": 750,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "start": 660,
+     "end": 780,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "start": 690,
+     "end": 870,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 870,
+     "end": 1050,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "DSC354",
+     "title": "Data Warehousing and Business Intelligence",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-2 (AB-1) G-01",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "start": 870,
+     "end": 1050,
+     "room": "107",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC275",
+     "title": "Computer Networks",
+     "teacher": "Ms. Ayesha Hussain",
+     "lab": "Mr. Muhammad Ahsan"
+    },
+    {
+     "code": "DSC354",
+     "title": "Data Warehousing and Business Intelligence",
+     "teacher": "Dr. Nusrat Shaheen",
+     "lab": "Dr. Nusrat Shaheen"
+    },
+    {
+     "code": "DSC327",
+     "title": "Data Visualization Techniques",
+     "teacher": "Dr. Sheneela Naz",
+     "lab": "Dr. Sheneela Naz"
+    },
+    {
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "teacher": "Ms. Anum Zahra",
+     "lab": "Zaeem Akbar"
+    },
+    {
+     "code": "CSC291",
+     "title": "Software Engineering",
+     "teacher": "Ms. Farah Saeed",
+     "lab": null
+    },
+    {
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "teacher": "Dr. Nadia Wajid",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-6",
+   "capacity": 42,
+   "sessions": [
+    {
+     "day": 5,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 510,
+     "end": 660,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC325",
+     "title": "Computer Organization & Assembly Language",
+     "start": 750,
+     "end": 870,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CYC367",
+     "title": "Security Analytics and Machine Learning",
+     "start": 750,
+     "end": 870,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CYC307",
+     "title": "Information Assurance",
+     "start": 870,
+     "end": 960,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 870,
+     "end": 960,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CYC390",
+     "title": "Vulnerability Assessment and Reverse Engineering",
+     "start": 750,
+     "end": 870,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC325",
+     "title": "Computer Organization & Assembly Language",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CYC367",
+     "title": "Security Analytics and Machine Learning",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "start": 960,
+     "end": 1050,
+     "room": "212",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CYC307",
+     "title": "Information Assurance",
+     "start": 960,
+     "end": 1050,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CYC390",
+     "title": "Vulnerability Assessment and Reverse Engineering",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-9",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CYC390",
+     "title": "Vulnerability Assessment and Reverse Engineering",
+     "teacher": "Ms. Aliya Awais (VF)",
+     "lab": "Ms. Aliya Awais (VF)"
+    },
+    {
+     "code": "CSC325",
+     "title": "Computer Organization & Assembly Language",
+     "teacher": "Dr. Ali Raza",
+     "lab": "Mr. Muhammad Bilal Qasim"
+    },
+    {
+     "code": "CYC367",
+     "title": "Security Analytics and Machine Learning",
+     "teacher": "Ms. Shafaq Rasheed",
+     "lab": "Ms. Shafaq Rasheed"
+    },
+    {
+     "code": "CYC307",
+     "title": "Information Assurance",
+     "teacher": "Aliya Awais VF",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Ms. Lubna Waqar",
+     "lab": null
+    },
+    {
+     "code": "MTH231",
+     "title": "Linear Algebra",
+     "teacher": "Prof. Dr. Adeel Ahmed",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-7A",
+   "capacity": 112,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 510,
+     "end": 630,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC441",
+     "title": "Compiler Construction",
+     "start": 510,
+     "end": 630,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC365",
+     "title": "HCI and Computer Graphics",
+     "start": 630,
+     "end": 750,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC334",
+     "title": "Technical and Business Writing",
+     "start": 600,
+     "end": 690,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC334",
+     "title": "Technical and Business Writing",
+     "start": 600,
+     "end": 690,
+     "room": "110",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 750,
+     "end": 870,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-15",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC365",
+     "title": "HCI and Computer Graphics",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-15",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC441",
+     "title": "Compiler Construction",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-15",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-15",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC365",
+     "title": "HCI and Computer Graphics",
+     "teacher": "Dr. Gulmina Rextin",
+     "lab": "Dr. Gulmina Rextin"
+    },
+    {
+     "code": "CSC441",
+     "title": "Compiler Construction",
+     "teacher": "Mr. Salman Aslam",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": "Mr. Muhammad Rashid Mukhtar",
+     "lab": "Mr. Muhammad Rashid Mukhtar"
+    },
+    {
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "teacher": "Mr. Qasim Malik",
+     "lab": "Ms. Maheen Gul"
+    },
+    {
+     "code": "CSC334",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Maria Khan",
+     "lab": null
+    },
+    {
+     "code": "CSC498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-7B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 510,
+     "end": 690,
+     "room": "CL-6",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 510,
+     "end": 690,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 750,
+     "end": 870,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC334",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC334",
+     "title": "Technical and Business Writing",
+     "start": 690,
+     "end": 780,
+     "room": "CH-1 (Chemistry Dept.)",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC365",
+     "title": "HCI and Computer Graphics",
+     "start": 870,
+     "end": 990,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC441",
+     "title": "Compiler Construction",
+     "start": 870,
+     "end": 990,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC441",
+     "title": "Compiler Construction",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-9",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 870,
+     "end": 990,
+     "room": "111",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC365",
+     "title": "HCI and Computer Graphics",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-9",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC365",
+     "title": "HCI and Computer Graphics",
+     "teacher": "Dr. Gulmina Rextin",
+     "lab": "Dr. Gulmina Rextin"
+    },
+    {
+     "code": "CSC441",
+     "title": "Compiler Construction",
+     "teacher": "Mr. Salman Aslam",
+     "lab": "Mr. Salman Aslam"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": "Ms. Saadia Maqbool",
+     "lab": "Ms. Saadia Maqbool"
+    },
+    {
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "teacher": "Mr. Qasim Malik",
+     "lab": "Ms. Maheen Gul"
+    },
+    {
+     "code": "CSC334",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Maria Khan",
+     "lab": null
+    },
+    {
+     "code": "CSC498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-7A",
+   "capacity": 93,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing (DevOps)",
+     "start": 510,
+     "end": 690,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "start": 510,
+     "end": 690,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing (DevOps)",
+     "start": 510,
+     "end": 630,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC302",
+     "title": "Software Quality Engineering",
+     "start": 690,
+     "end": 870,
+     "room": "CL-11",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSE482",
+     "title": "Automated Software Testing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSE482",
+     "title": "Automated Software Testing",
+     "start": 660,
+     "end": 780,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "start": 870,
+     "end": 990,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC302",
+     "title": "Software Quality Engineering",
+     "start": 870,
+     "end": 990,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 870,
+     "end": 1050,
+     "room": "211",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC302",
+     "title": "Software Quality Engineering",
+     "teacher": "Dr. Uzair Iqbal Junjua",
+     "lab": "Ms. Lailma Javed"
+    },
+    {
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "teacher": "Dr. Tehseen Riaz Abbasi",
+     "lab": "Dr. Tehseen Riaz Abbasi"
+    },
+    {
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing (DevOps)",
+     "teacher": "Dr. Muhammad Imran",
+     "lab": "Dr. Muhammad Imran"
+    },
+    {
+     "code": "CSE482",
+     "title": "Automated Software Testing",
+     "teacher": "Dr. Najmun Nisa",
+     "lab": "Dr. Najmun Nisa"
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Saira Ali Husnain",
+     "lab": null
+    },
+    {
+     "code": "CSE498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-7B",
+   "capacity": null,
+   "sessions": [
+    {
+     "day": 2,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing (DevOps)",
+     "start": 510,
+     "end": 690,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "start": 510,
+     "end": 690,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing (DevOps)",
+     "start": 510,
+     "end": 630,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 870,
+     "end": 960,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSC302",
+     "title": "Software Quality Engineering",
+     "start": 690,
+     "end": 870,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 4,
+     "code": "CSE482",
+     "title": "Automated Software Testing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "CSE482",
+     "title": "Automated Software Testing",
+     "start": 660,
+     "end": 780,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 960,
+     "end": 1050,
+     "room": "207",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "start": 870,
+     "end": 990,
+     "room": "211",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "CSC302",
+     "title": "Software Quality Engineering",
+     "start": 870,
+     "end": 990,
+     "room": "208",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC302",
+     "title": "Software Quality Engineering",
+     "teacher": "Dr. Uzair Iqbal Junjua",
+     "lab": "TA"
+    },
+    {
+     "code": "CSE325",
+     "title": "Software Construction and Development",
+     "teacher": "Dr. Tehseen Riaz Abbasi",
+     "lab": "Dr. Tehseen Riaz Abbasi"
+    },
+    {
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing (DevOps)",
+     "teacher": "Mr. Qasim Malik",
+     "lab": "Ms. Maheen Gul"
+    },
+    {
+     "code": "CSE482",
+     "title": "Automated Software Testing",
+     "teacher": "Dr. Najmun Nisa",
+     "lab": "Dr. Najmun Nisa"
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Mr. Mehmood-ul Hassan",
+     "lab": null
+    },
+    {
+     "code": "CSE498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-7",
+   "capacity": 48,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC325",
+     "title": "Computer Organization & Assembly Language",
+     "start": 510,
+     "end": 630,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "AIC380",
+     "title": "Artificial Neural Networks and Deep Learning",
+     "start": 510,
+     "end": 630,
+     "room": "G08",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC325",
+     "title": "Computer Organization & Assembly Language",
+     "start": 510,
+     "end": 690,
+     "room": "CL-15",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "AIC380",
+     "title": "Artificial Neural Networks and Deep Learning",
+     "start": 510,
+     "end": 660,
+     "room": "CL-18 (Phy. Dept.)",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "AIC456",
+     "title": "Reinforcement Learning",
+     "start": 630,
+     "end": 750,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "AIC456",
+     "title": "Reinforcement Learning",
+     "start": 660,
+     "end": 780,
+     "room": "CL-18 (Phy. Dept.)",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 750,
+     "end": 870,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-9",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "start": 750,
+     "end": 870,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-9",
+     "lab": true
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC325",
+     "title": "Computer Organization & Assembly Language",
+     "teacher": "Mr. Rashid Mehmood",
+     "lab": "Ms. Zahida Walayat"
+    },
+    {
+     "code": "CSC337",
+     "title": "Advanced Web Technologies",
+     "teacher": "Mr. Amir Shabir Pare",
+     "lab": "Maham Kashif"
+    },
+    {
+     "code": "AIC456",
+     "title": "Reinforcement Learning",
+     "teacher": "Dr. Tehseen Zia",
+     "lab": "Dr. Tehseen Zia"
+    },
+    {
+     "code": "AIC380",
+     "title": "Artificial Neural Networks and Deep Learning",
+     "teacher": "Dr. Zobia Rehman",
+     "lab": "Zaeem Akbar"
+    },
+    {
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "teacher": "Mr. Tanveer Ahmed",
+     "lab": "Zaeem Akbar"
+    },
+    {
+     "code": "AIC498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-7",
+   "capacity": 45,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "start": 510,
+     "end": 630,
+     "room": "112",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "AIC380",
+     "title": "Artificial Neural Networks and Deep Learning",
+     "start": 510,
+     "end": 630,
+     "room": "G08",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "start": 510,
+     "end": 690,
+     "room": "CL-2 (AB-1) G-01",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC418",
+     "title": "DevOps for Cloud Computing",
+     "start": 630,
+     "end": 750,
+     "room": "112",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "CSC418",
+     "title": "DevOps for Cloud Computing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-2 (AB-1) G-01",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 870,
+     "end": 960,
+     "room": "106",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly language",
+     "start": 750,
+     "end": 870,
+     "room": "112",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "AIC380",
+     "title": "Artificial Neural Networks and Deep Learning",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly language",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-10",
+     "lab": true
+    },
+    {
+     "day": 5,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 960,
+     "end": 1050,
+     "room": "106",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "AIC365",
+     "title": "Natural Language Processing",
+     "teacher": "Dr. Zobia Rehman",
+     "lab": "TA"
+    },
+    {
+     "code": "CSC418",
+     "title": "DevOps for Cloud Computing",
+     "teacher": "Mr. Qasim Malik",
+     "lab": "Mr. Qasim Malik"
+    },
+    {
+     "code": "CSC325",
+     "title": "Computer Organization and Assembly language",
+     "teacher": "Mr. Taimur Shahzad",
+     "lab": "TA"
+    },
+    {
+     "code": "AIC380",
+     "title": "Artificial Neural Networks and Deep Learning",
+     "teacher": "Dr. Zobia Rehman",
+     "lab": "Naima Javed"
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Maria Khan",
+     "lab": null
+    },
+    {
+     "code": "DSC498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-7",
+   "capacity": 37,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC418",
+     "title": "DevOps for Cloud Computing",
+     "start": 510,
+     "end": 690,
+     "room": "CL-12",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 510,
+     "end": 630,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CYC378",
+     "title": "Penetration Testing",
+     "start": 510,
+     "end": 630,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "CYC386",
+     "title": "Secure Software Design and Development",
+     "start": 690,
+     "end": 870,
+     "room": "CL-2 (AB-1) G-01",
+     "lab": true
+    },
+    {
+     "day": 3,
+     "code": "CSC418",
+     "title": "DevOps for Cloud Computing",
+     "start": 630,
+     "end": 750,
+     "room": "Room# 125 (HL)",
+     "lab": false
+    },
+    {
+     "day": 6,
+     "code": "CYC378",
+     "title": "Penetration Testing",
+     "start": 690,
+     "end": 870,
+     "room": "CL-14",
+     "lab": true
+    },
+    {
+     "day": 1,
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-2 (AB-1) G-01",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "CYC386",
+     "title": "Secure Software Design and Development",
+     "start": 870,
+     "end": 1050,
+     "room": "109",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "start": 780,
+     "end": 870,
+     "room": "206",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC303",
+     "title": "Mobile Application Development",
+     "teacher": "Ms. Sara Ali",
+     "lab": "Mr. Adnan Karamat"
+    },
+    {
+     "code": "CSC418",
+     "title": "DevOps for Cloud Computing",
+     "teacher": "Dr. Muhammad Imran",
+     "lab": "Ms. Maheen Gul"
+    },
+    {
+     "code": "CYC378",
+     "title": "Penetration Testing",
+     "teacher": "Mr. Ehtisham Dawood (VF)",
+     "lab": "Mr. Ehtisham Dawood (VF)"
+    },
+    {
+     "code": "CYC386",
+     "title": "Secure Software Design and Development",
+     "teacher": "Mr. Muhammad Ahmed Nawaz (VF)",
+     "lab": "Mr. Muhammad Ahmed Nawaz (VF)"
+    },
+    {
+     "code": "HUM121",
+     "title": "Technical and Business Writing",
+     "teacher": "Ms. Muneeba Umar",
+     "lab": null
+    },
+    {
+     "code": "CYC498",
+     "title": "Capstone Project I",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCS-8",
+   "capacity": 87,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 510,
+     "end": 690,
+     "room": "CL-7",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 870,
+     "end": 960,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 870,
+     "end": 1050,
+     "room": "CL-9",
+     "lab": true
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 960,
+     "end": 1050,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 960,
+     "end": 1050,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 4,
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "start": 870,
+     "end": 990,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 960,
+     "end": 1050,
+     "room": "G-08 (AB-2)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "teacher": "Mr. Abeer Farooq",
+     "lab": null
+    },
+    {
+     "code": "CSC334",
+     "title": "Parallel and Distributed Computing",
+     "teacher": "Ms. Anum Zahra",
+     "lab": "Ms. Anum Zahra"
+    },
+    {
+     "code": "HUM430",
+     "title": "French",
+     "teacher": "Mr. Sadan Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM434",
+     "title": "Chinese",
+     "teacher": null,
+     "lab": null
+    },
+    {
+     "code": "CSC499",
+     "title": "Senior Design Project II",
+     "teacher": "0",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BSE-8",
+   "capacity": 52,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSE356",
+     "title": "Formal Methods",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSE356",
+     "title": "Formal Methods",
+     "start": 960,
+     "end": 1050,
+     "room": "107",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 960,
+     "end": 1050,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 960,
+     "end": 1050,
+     "room": "G-08",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 960,
+     "end": 1050,
+     "room": "G-08",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSE356",
+     "title": "Formal Methods",
+     "teacher": "Dr. Saira Beg",
+     "lab": null
+    },
+    {
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "teacher": "Mr. Abeer Farooq",
+     "lab": null
+    },
+    {
+     "code": "HUM430",
+     "title": "French",
+     "teacher": "Mr. Sadan Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM434",
+     "title": "Chinese",
+     "teacher": null,
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BAI-8",
+   "capacity": 45,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "AIC410",
+     "title": "Professional Practices in AI",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "AIC378",
+     "title": "Speech Processing",
+     "start": 870,
+     "end": 960,
+     "room": "210",
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "AIC410",
+     "title": "Professional Practices in AI",
+     "start": 960,
+     "end": 1050,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 960,
+     "end": 1050,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "AIC378",
+     "title": "Speech Processing",
+     "start": 960,
+     "end": 1050,
+     "room": "210",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "AIC410",
+     "title": "Professional Practices in AI",
+     "teacher": "Mr. Umar Sheraz",
+     "lab": null
+    },
+    {
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "teacher": "Mr. Abeer Farooq",
+     "lab": null
+    },
+    {
+     "code": "AIC378",
+     "title": "Speech Processing",
+     "teacher": "Dr. Amir Rasheed Ch.",
+     "lab": null
+    },
+    {
+     "code": "AIC499",
+     "title": "Final Year Project - II",
+     "teacher": "0",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BDS-8",
+   "capacity": 52,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "CSC410",
+     "title": "Professional Practices",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "CSC410",
+     "title": "Professional Practices",
+     "start": 960,
+     "end": 1050,
+     "room": "G-05",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 960,
+     "end": 1050,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 960,
+     "end": 1050,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 960,
+     "end": 1050,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "CSC410",
+     "title": "Professional Practices",
+     "teacher": "Mr. Umar Sheraz",
+     "lab": null
+    },
+    {
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "teacher": "Mr. Abeer Farooq",
+     "lab": null
+    },
+    {
+     "code": "HUM430",
+     "title": "French",
+     "teacher": "Mr. Sadan Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM434",
+     "title": "Chinese",
+     "teacher": null,
+     "lab": null
+    },
+    {
+     "code": "DSC499",
+     "title": "Final Year Project II",
+     "teacher": "0",
+     "lab": null
+    }
+   ]
+  },
+  {
+   "class": "BCT-8",
+   "capacity": 40,
+   "sessions": [
+    {
+     "day": 1,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 870,
+     "end": 960,
+     "room": null,
+     "lab": false
+    },
+    {
+     "day": 1,
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "start": 960,
+     "end": 1050,
+     "room": "208",
+     "lab": false
+    },
+    {
+     "day": 2,
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "start": 960,
+     "end": 1050,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 3,
+     "code": "HUM430",
+     "title": "French",
+     "start": 960,
+     "end": 1050,
+     "room": "G-06",
+     "lab": false
+    },
+    {
+     "day": 5,
+     "code": "HUM434",
+     "title": "Chinese",
+     "start": 960,
+     "end": 1050,
+     "room": "G-05 (AB-2)",
+     "lab": false
+    }
+   ],
+   "courses": [
+    {
+     "code": "ECO484",
+     "title": "Project Planning and Monitoring",
+     "teacher": "Mr. Abeer Farooq",
+     "lab": null
+    },
+    {
+     "code": "MTH262",
+     "title": "Statistics and Probability Theory",
+     "teacher": "Dr. Aamna Nazir",
+     "lab": null
+    },
+    {
+     "code": "HUM430",
+     "title": "French",
+     "teacher": "Mr. Sadan Ali",
+     "lab": null
+    },
+    {
+     "code": "HUM434",
+     "title": "Chinese",
+     "teacher": null,
+     "lab": null
+    },
+    {
+     "code": "CYC499",
+     "title": "Final Year Project II",
+     "teacher": "0",
+     "lab": null
+    },
+    {
+     "code": "CSC101",
+     "title": "Applications of",
+     "teacher": null,
+     "lab": null
+    },
+    {
+     "code": "CSC103",
+     "title": "Programming Fundamentals",
+     "teacher": "Ms.Basma Nisar(VF)",
+     "lab": "Ms.Basma Nisar(VF)"
+    },
+    {
+     "code": "CSC241",
+     "title": "Object Oriented Programming",
+     "teacher": "Dr. Yasir Munir",
+     "lab": "Dr. Najmun Nisa"
+    },
+    {
+     "code": "CSC211",
+     "title": "Data Structures",
+     "teacher": "Mr. Zahid Anwar",
+     "lab": "Mr. Zahid Anwar"
+    },
+    {
+     "code": "CSC101",
+     "title": "Applications of Information and Communication Technologies",
+     "teacher": "TBA",
+     "lab": "TBA"
+    },
+    {
+     "code": "MTH105",
+     "title": "Multivariable Calculus",
+     "teacher": "0",
+     "lab": null
+    },
+    {
+     "code": "MTH104",
+     "title": "Calculus and Analytic Geometry",
+     "teacher": "0",
+     "lab": null
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "BCS-1B MTH091 on Wednesday: no time given"
+ ]
+}

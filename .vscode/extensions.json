@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "Prisma.prisma",
+    "bradlc.vscode-tailwindcss",
+    "oxc.oxc-vscode",
+    "bierner.markdown-mermaid"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CourseCompass: start",
+      "detail": "Starts the database, the API (port 4000) and the website (http://localhost:5173)",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "reveal": "always", "focus": true },
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "CourseCompass: reset data",
+      "detail": "Deletes everything entered and reloads the courses, the Fall 2026 timetable and the staff accounts (stop the app first)",
+      "type": "shell",
+      "command": "npm run seed",
+      "problemMatcher": []
+    },
+    {
+      "label": "CourseCompass: run tests",
+      "type": "shell",
+      "command": "npm test",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "CourseCompass: first-time setup",
+      "type": "shell",
+      "command": "npm run setup",
+      "problemMatcher": []
+    }
+  ]
+}

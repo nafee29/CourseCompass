@@ -1,0 +1,275 @@
+// CourseCompass relational schema (PostgreSQL).
+// Extra rules Prisma cannot express (CHECK constraints, partial unique index)
+// are written by hand at the end of migrations/0001_init/migration.sql.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  STUDENT
+  ADVISOR
+  ADMIN
+}
+
+enum PlanStatus {
+  DRAFT
+  SUBMITTED
+  APPROVED
+  REJECTED
+}
+
+enum Decision {
+  APPROVED
+  REJECTED
+  REVOKED
+}
+
+enum CourseType {
+  THEORY
+  LAB
+  THEORY_LAB
+}
+
+enum SlotKind {
+  LECTURE
+  LAB
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  name         String
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  role         Role     @default(STUDENT)
+  regNo        String?  @unique @map("reg_no")
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  completed     CompletedCourse[]
+  plans         Plan[]              @relation("StudentPlans")
+  assignedPlans Plan[]              @relation("AdvisorPlans")
+  approvals     Approval[]
+  statusChanges PlanStatusHistory[]
+  studying      StudyingCourse[]
+
+  @@map("users")
+}
+
+// A heading of the scheme of studies, e.g. "Domain Elective (any seven)".
+// requiredCount: null = every course is mandatory, n = any n, 0 = never required.
+model CourseGroup {
+  id            Int      @id @default(autoincrement())
+  name          String   @unique
+  requiredCount Int?     @map("required_count")
+  courses       Course[]
+
+  @@map("course_groups")
+}
+
+model Course {
+  id          Int        @id @default(autoincrement())
+  code        String     @unique
+  title       String
+  creditHours Int        @map("credit_hours")
+  type        CourseType
+  active      Boolean    @default(true)
+  groupId     Int        @map("group_id")
+
+  group         CourseGroup       @relation(fields: [groupId], references: [id], onDelete: Restrict)
+  prerequisites Prerequisite[]    @relation("CourseRules")
+  unlocks       Prerequisite[]    @relation("UsedAsPrerequisite")
+  sections      Section[]
+  completions   CompletedCourse[]
+  studiedBy     StudyingCourse[]
+
+  @@map("courses")
+}
+
+// Rows sharing (courseId, groupNo) are alternatives (OR); groups combine with AND.
+model Prerequisite {
+  id             Int     @id @default(autoincrement())
+  courseId       Int     @map("course_id")
+  prereqCourseId Int     @map("prereq_course_id")
+  groupNo        Int     @map("group_no")
+  minGrade       String  @default("D") @map("min_grade")
+  concurrent     Boolean @default(false) // co-requisite: may be taken in the same plan
+
+  course Course @relation("CourseRules", fields: [courseId], references: [id], onDelete: Cascade)
+  prereq Course @relation("UsedAsPrerequisite", fields: [prereqCourseId], references: [id], onDelete: Restrict)
+
+  @@unique([courseId, groupNo, prereqCourseId])
+  @@index([prereqCourseId])
+  @@map("prerequisites")
+}
+
+model Term {
+  id                Int      @id @default(autoincrement())
+  name              String   @unique
+  registrationOpen  DateTime @map("registration_open")
+  registrationClose DateTime @map("registration_close")
+  minCredits        Int      @map("min_credits")
+  maxCredits        Int      @map("max_credits")
+
+  sections Section[]
+  plans    Plan[]
+
+  @@map("terms")
+}
+
+model Section {
+  id            Int    @id @default(autoincrement())
+  courseId      Int    @map("course_id")
+  termId        Int    @map("term_id")
+  name          String
+  instructor    String
+  labInstructor String?  @map("lab_instructor")
+  room          String
+  capacity      Int
+  enrolledCount Int    @default(0) @map("enrolled_count")
+
+  course     Course            @relation(fields: [courseId], references: [id], onDelete: Restrict)
+  term       Term              @relation(fields: [termId], references: [id], onDelete: Restrict)
+  slots      SectionSlot[]
+  planItems  PlanItem[]
+  conflictsA SectionConflict[] @relation("ConflictA")
+  conflictsB SectionConflict[] @relation("ConflictB")
+
+  @@unique([courseId, termId, name])
+  @@index([courseId])
+  @@index([termId])
+  @@map("sections")
+}
+
+// day: 1 = Monday ... 6 = Saturday. Times are minutes after midnight.
+model SectionSlot {
+  id        Int      @id @default(autoincrement())
+  sectionId Int      @map("section_id")
+  day       Int
+  startTime Int      @map("start_time")
+  endTime   Int      @map("end_time")
+  kind      SlotKind @default(LECTURE)
+  room      String?
+
+  section Section @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+
+  @@index([sectionId])
+  @@map("section_slots")
+}
+
+// Precomputed conflict map: one row per overlapping pair, always sectionAId < sectionBId.
+model SectionConflict {
+  sectionAId Int @map("section_a_id")
+  sectionBId Int @map("section_b_id")
+
+  sectionA Section @relation("ConflictA", fields: [sectionAId], references: [id], onDelete: Cascade)
+  sectionB Section @relation("ConflictB", fields: [sectionBId], references: [id], onDelete: Cascade)
+
+  @@id([sectionAId, sectionBId])
+  @@index([sectionBId])
+  @@map("section_conflicts")
+}
+
+model CompletedCourse {
+  id        Int    @id @default(autoincrement())
+  studentId Int    @map("student_id")
+  courseId  Int    @map("course_id")
+  grade     String
+  term      String
+
+  student User   @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  course  Course @relation(fields: [courseId], references: [id], onDelete: Restrict)
+
+  @@unique([studentId, courseId])
+  @@index([studentId])
+  @@map("completed_courses")
+}
+
+model Plan {
+  id           Int        @id @default(autoincrement())
+  studentId    Int        @map("student_id")
+  termId       Int        @map("term_id")
+  advisorId    Int?       @map("advisor_id")
+  name         String
+  status       PlanStatus @default(DRAFT)
+  totalCredits Int        @default(0) @map("total_credits")
+  createdAt    DateTime   @default(now()) @map("created_at")
+  updatedAt    DateTime   @updatedAt @map("updated_at")
+
+  student   User                @relation("StudentPlans", fields: [studentId], references: [id], onDelete: Restrict)
+  advisor   User?               @relation("AdvisorPlans", fields: [advisorId], references: [id], onDelete: Restrict)
+  term      Term                @relation(fields: [termId], references: [id], onDelete: Restrict)
+  items     PlanItem[]
+  approvals Approval[]
+  history   PlanStatusHistory[]
+
+  @@index([status])
+  @@index([studentId, termId])
+  @@index([advisorId, status])
+  @@map("plans")
+}
+
+model PlanItem {
+  id        Int @id @default(autoincrement())
+  planId    Int @map("plan_id")
+  sectionId Int @map("section_id")
+
+  plan    Plan    @relation(fields: [planId], references: [id], onDelete: Cascade)
+  section Section @relation(fields: [sectionId], references: [id], onDelete: Restrict)
+
+  @@unique([planId, sectionId])
+  @@index([sectionId])
+  @@map("plan_items")
+}
+
+model Approval {
+  id        Int      @id @default(autoincrement())
+  planId    Int      @map("plan_id")
+  advisorId Int      @map("advisor_id")
+  decision  Decision
+  remarks   String   @default("")
+  decidedAt DateTime @default(now()) @map("decided_at")
+
+  plan    Plan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  advisor User @relation(fields: [advisorId], references: [id], onDelete: Restrict)
+
+  @@index([planId])
+  @@map("approvals")
+}
+
+model PlanStatusHistory {
+  id          Int         @id @default(autoincrement())
+  planId      Int         @map("plan_id")
+  fromStatus  PlanStatus? @map("from_status")
+  toStatus    PlanStatus  @map("to_status")
+  changedById Int         @map("changed_by")
+  note        String      @default("")
+  changedAt   DateTime    @default(now()) @map("changed_at")
+
+  plan      Plan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  changedBy User @relation(fields: [changedById], references: [id], onDelete: Restrict)
+
+  @@index([planId])
+  @@map("plan_status_history")
+}
+
+
+// Courses a student is taking right now, read from the current semester of their CU Online
+// result card. The plan builder places them on the timetable for that term.
+model StudyingCourse {
+  id        Int    @id @default(autoincrement())
+  studentId Int    @map("student_id")
+  courseId  Int    @map("course_id")
+  term      String
+
+  student User   @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  course  Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, courseId])
+  @@map("studying_courses")
+}
