@@ -7,7 +7,7 @@
   "functions": {
     "api/index.js": {
       "maxDuration": 30,
-      "includeFiles": "{server/node_modules/.prisma/client/**,server/node_modules/pdfjs-dist/legacy/build/**,server/prisma/timetable/*.json}"
+      "includeFiles": "{server/node_modules/.prisma/client/**,server/node_modules/pdfjs-dist/legacy/build/**,server/node_modules/@napi-rs/**,server/prisma/timetable/*.json}"
     }
   },
   "rewrites": [

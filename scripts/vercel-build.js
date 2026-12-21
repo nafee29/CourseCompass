@@ -17,7 +17,8 @@ if (!process.env.DATABASE_URL && !process.env.POSTGRES_PRISMA_URL) {
 const direct = process.env.DATABASE_URL_UNPOOLED || process.env.POSTGRES_URL_NON_POOLING || process.env.DATABASE_URL;
 
 console.log('== Server packages');
-run('npm ci --no-audit --no-fund --omit=optional', server); // optional = the local embedded PostgreSQL, not needed here
+// Optional packages are needed: the PDF reader (pdfjs) uses @napi-rs/canvas for DOMMatrix even to read text.
+run('npm ci --no-audit --no-fund', server);
 console.log('== Database client and tables');
 run('node node_modules/prisma/build/index.js generate', server);
 run('node node_modules/prisma/build/index.js migrate deploy', server, { DATABASE_URL: direct });

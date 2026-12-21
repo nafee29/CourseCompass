@@ -40,6 +40,7 @@ exports.previewImport = async (req, res) => {
   }
   let lines;
   try { lines = await pdfLines(pdf); } catch (err) {
+    console.error('Result card PDF could not be read:', err); // shows in the server or Vercel logs
     throw new HttpError(400, err.tooLong ? 'This PDF has too many pages for a result card.' : 'This PDF could not be read. Save the result card from CU Online again and retry.');
   }
   const card = parseResultCard(lines);
