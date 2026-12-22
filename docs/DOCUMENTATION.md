@@ -131,7 +131,8 @@ SUBMITTED or APPROVED plan per student and term.
 
 **Added to the proposal's design:** `course_groups` (counts degree progress and limits electives),
 `section_conflicts` (clash map), `plan_status_history` (who changed what), `plans.advisor_id`,
-`prerequisites.concurrent` (courses taken together) and revoking an approval.
+`prerequisites.concurrent` (courses taken together), `studying_courses` (the current semester from the
+result card), `sections.lab_instructor` and revoking an approval.
 
 ### Plan states
 
@@ -242,12 +243,12 @@ explains what will happen.
 
 ## 7. Testing
 
-`npm test` runs 41 tests: the engine alone, and the API against a real PostgreSQL test database,
+`npm test` runs 50 tests: the engine and the PDF and name readers alone, and the API against a real PostgreSQL test database,
 including simultaneous approvals, submissions and rule changes.
 
 ## 8. Limits and assumptions
 
-- Transcripts are typed in by students. The advisor has to compare them with the official record.
+- Transcripts come from the student: imported from a result card PDF or typed in. They can be edited, so the advisor compares them with the official record.
 - Sections, teachers, times and rooms come from the department's Fall 2026 timetable PDF (see the README). Credit limits are set per term. The generator's weights are our own judgement (`WEIGHTS` in `generator.js`).
 - Grades are assumed to run A to D with plus and minus, F being a fail. Only the latest grade per course is kept.
 - Instructor and room double-booking is not checked, and there are no waiting lists or email messages.

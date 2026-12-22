@@ -173,8 +173,8 @@ function GpaCalculator({ studying, record }) {
         <p className="mb-4 text-muted">Choose the grade you expect in each course. GPA is the average of grade points, weighted by credit hours.</p>
         <ul className="space-y-3">
           {list.map((r, i) => (
-            <li key={r.id} className="grid grid-cols-[minmax(0,1fr)_90px_120px_44px] items-end gap-2 sm:gap-3">
-              <Input label={i === 0 ? 'Course' : undefined} aria-label={i ? `Course ${i + 1}` : undefined} placeholder={`Course ${i + 1}`} value={r.name} onChange={(e) => set(r.id, { name: e.target.value })} />
+            <li key={r.id} className="grid grid-cols-[1fr_1fr_44px] items-end gap-2 sm:grid-cols-[minmax(0,1fr)_90px_120px_44px] sm:gap-3">
+              <Input className="col-span-3 sm:col-span-1" label={i === 0 ? 'Course' : undefined} aria-label={i ? `Course ${i + 1}` : undefined} placeholder={`Course ${i + 1}`} value={r.name} onChange={(e) => set(r.id, { name: e.target.value })} />
               <Select label={i === 0 ? 'Credits' : undefined} aria-label={i ? `Credits of course ${i + 1}` : undefined} value={r.credits} onChange={(e) => set(r.id, { credits: Number(e.target.value) })}>{[1, 2, 3, 4].map((n) => <option key={n} value={n}>{n}</option>)}</Select>
               <Select label={i === 0 ? 'Grade' : undefined} aria-label={i ? `Grade of course ${i + 1}` : undefined} value={r.grade} onChange={(e) => set(r.id, { grade: e.target.value })}>
                 <option value="">–</option>{LETTERS.map((g) => <option key={g} value={g}>{g} ({fixed(GRADE_POINTS[g])})</option>)}
