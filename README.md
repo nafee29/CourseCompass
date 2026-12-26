@@ -190,4 +190,3 @@ docs/                   documentation, Postman       server/tests            uni
 | --- | --- | --- |
 | <img src="https://github.com/nafee29.png?size=80" width="40" alt=""> | Nafay Anjum | [@nafee29](https://github.com/nafee29) |
 | <img src="https://github.com/sidra-16.png?size=80" width="40" alt=""> | Sidra Tul Muntaha | [@sidra-16](https://github.com/sidra-16) |
-| <img src="https://github.com/claude.png?size=80" width="40" alt=""> | Claude (AI assistant by Anthropic) | [@claude](https://github.com/claude) |
