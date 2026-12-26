@@ -7,8 +7,21 @@ const { password } = require('../src/validators');
 
 const STAFF = ['admin', 'advisor', 'advisor2'].map((handle) => `${handle}@coursecompass.test`);
 
-async function setStaffPasswords(prisma, wanted) {
-  const problem = wanted ? password.safeParse(wanted).error?.issues[0].message : 'STAFF_PASSWORD is not set.';
+// Names the missing parts, never the value, because this ends up in the build log.
+function passwordProblem(value) {
+  if (!value) return 'STAFF_PASSWORD is not set.';
+  if (password.safeParse(value).success) return undefined;
+  const missing = [
+    [value.length >= 10, '10 or more characters'], [value.length <= 72, 'at most 72 characters'],
+    [/[A-Z]/.test(value), 'a capital letter'], [/[a-z]/.test(value), 'a small letter'], [/\d/.test(value), 'a number'],
+    [/[!@#$%]/.test(value), 'one of ! @ # $ %'], [!/\s/.test(value), 'no spaces inside it'],
+  ].filter(([ok]) => !ok).map(([, rule]) => rule);
+  return `STAFF_PASSWORD still needs: ${missing.join(', ')}.`;
+}
+
+async function setStaffPasswords(prisma, setting) {
+  const wanted = setting?.trim(); // a pasted value often ends with a space or a new line
+  const problem = passwordProblem(wanted);
   let changed = 0;
   if (!problem) {
     for (const user of await prisma.user.findMany({ where: { email: { in: STAFF } } })) {

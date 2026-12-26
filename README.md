@@ -116,7 +116,7 @@ student accounts: a student registers on the sign-in page with a registration nu
 | `npm run setup` | First time only: packages, database, courses and timetable |
 | `npm run dev` | Database, API (port 4000) and client (port 5173), restarting on changes |
 | `npm start` | Build the client and serve everything from http://localhost:4000 |
-| `npm test` | Run the 54 tests in a separate test database |
+| `npm test` | Run the 55 tests in a separate test database |
 | `npm run seed` | **Deletes all data**, including students, and reloads the starting data |
 
 ## Planning rules

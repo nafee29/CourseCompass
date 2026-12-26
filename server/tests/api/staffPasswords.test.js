@@ -22,8 +22,13 @@ test.each([[undefined], ['weak']])('changes nothing when the setting is unusable
   expect(await matches(emails.admin, OLD)).toBe(true);
 });
 
+test('names the missing rules without repeating the value', async () => {
+  const { problem } = await setStaffPasswords(prisma, 'lowercase&only');
+  expect(problem).toBe('STAFF_PASSWORD still needs: a capital letter, a number, one of ! @ # $ %.');
+});
+
 test('sets the private password once and leaves other accounts alone', async () => {
-  expect((await setStaffPasswords(prisma, NEW)).changed).toBe(1);
+  expect((await setStaffPasswords(prisma, `${NEW} \n`)).changed).toBe(1);
   expect(await matches(emails.admin, NEW)).toBe(true);
   expect((await setStaffPasswords(prisma, NEW)).changed).toBe(0);
   expect(await matches(emails.other, OLD)).toBe(true);

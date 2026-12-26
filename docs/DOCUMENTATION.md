@@ -244,7 +244,7 @@ explains what will happen.
 
 ## 7. Testing
 
-`npm test` runs 54 tests: the engine and the PDF and name readers alone, and the API against a real PostgreSQL test database,
+`npm test` runs 55 tests: the engine and the PDF and name readers alone, and the API against a real PostgreSQL test database,
 including simultaneous approvals, submissions and rule changes.
 
 ## 8. Limits and assumptions
