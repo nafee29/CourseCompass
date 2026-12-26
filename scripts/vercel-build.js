@@ -30,6 +30,8 @@ if (count.status !== 0) { console.error(count.stderr); process.exit(1); }
 const accounts = Number(count.stdout.trim().split('\n').pop());
 if (accounts === 0) run('node prisma/seed.js', server, { DATABASE_URL: direct, POSTGRES_PRISMA_URL: '' });
 else console.log(`Kept the existing data (${accounts} accounts).`);
+console.log('== Staff passwords');
+run('node scripts/staff-passwords.js', server, { DATABASE_URL: direct, POSTGRES_PRISMA_URL: '' });
 console.log('== Client');
 run('npm ci --no-audit --no-fund', client);
 run('npm run build', client);

@@ -89,7 +89,8 @@ To use your own PostgreSQL, change `DATABASE_URL` in `server/.env`.
 | `advisor@coursecompass.test` | Advisor (Dr. Salman Raza) |
 | `advisor2@coursecompass.test` | Advisor (Dr. Nida Farhan) |
 
-Their password is `DEMO_PASSWORD` in [server/prisma/seed.js](server/prisma/seed.js). There are no
+On your own computer their password is `DEMO_PASSWORD` in [server/prisma/seed.js](server/prisma/seed.js);
+it does not work on the live site. There are no
 student accounts: a student registers on the sign-in page with a registration number such as `FA24-BCS-001`.
 
 ## Try it
@@ -115,7 +116,7 @@ student accounts: a student registers on the sign-in page with a registration nu
 | `npm run setup` | First time only: packages, database, courses and timetable |
 | `npm run dev` | Database, API (port 4000) and client (port 5173), restarting on changes |
 | `npm start` | Build the client and serve everything from http://localhost:4000 |
-| `npm test` | Run the 50 tests in a separate test database |
+| `npm test` | Run the 54 tests in a separate test database |
 | `npm run seed` | **Deletes all data**, including students, and reloads the starting data |
 
 ## Planning rules
@@ -153,9 +154,9 @@ up later ones. It stops after 2.5 seconds. More in [docs/DOCUMENTATION.md](docs/
 2. In the project's **Storage** tab create a **Neon** Postgres database, connect it, and redeploy.
 3. Every push to `main` deploys again and applies new migrations. The first deploy also loads the
    starting data.
-
-No secrets need typing. The staff accounts use the password in the code, so treat a deployed site
-as a demo.
+4. In **Settings > Environment Variables** add `STAFF_PASSWORD` with a private password for the staff
+   accounts, then redeploy. The password in the code never works on a deployed site: until
+   `STAFF_PASSWORD` is set, the staff accounts there are locked.
 
 ## Known limitations
 

@@ -116,7 +116,7 @@ const revoke = z.object({ remarks: z.string({ required_error: 'Give a reason.' }
 
 module.exports = {
   transcriptImport,
-  idParam, termQuery, register, login, userCreate, userUpdate, course, courseQuery, prerequisites, term,
+  password, idParam, termQuery, register, login, userCreate, userUpdate, course, courseQuery, prerequisites, term,
   sectionCreate, sectionUpdate, sectionQuery, transcriptEntry, planCreate, planUpdate, planValidate, planGenerate,
   planSubmit, decision, revoke,
 };

@@ -147,6 +147,11 @@ async function main() {
   }
 }
 
-main()
-  .catch((err) => { console.error(err); process.exitCode = 1; })
-  .finally(() => prisma.$disconnect());
+module.exports = { DEMO_PASSWORD };
+
+// Only when run directly: loading this file for the password must never erase the database.
+if (require.main === module) {
+  main()
+    .catch((err) => { console.error(err); process.exitCode = 1; })
+    .finally(() => prisma.$disconnect());
+}
