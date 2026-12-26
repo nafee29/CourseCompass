@@ -3,6 +3,8 @@
 Intelligent, prerequisite-aware academic planning and course registration.
 CSC336 Web Technologies, Lab Semester Project, Team 12.
 
+**Live site:** https://coursecompass-alpha.vercel.app
+
 Students record the courses they have passed and see what they can take next. They build a
 clash-free timetable or let CourseCompass suggest one, then send it to an advisor. Approval
 reserves the seats. Administrators manage the catalogue and see where demand is higher than supply.
