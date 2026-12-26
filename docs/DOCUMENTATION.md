@@ -249,6 +249,6 @@ including simultaneous approvals, submissions and rule changes.
 ## 8. Limits and assumptions
 
 - Transcripts come from the student: imported from a result card PDF or typed in. They can be edited, so the advisor compares them with the official record.
-- Sections, teachers, times and rooms come from the department's Fall 2026 timetable PDF (see the README). Credit limits are set per term. The generator's weights are our own judgement (`WEIGHTS` in `generator.js`).
+- Sections, teachers, times and rooms come from the department's Fall 2026 timetable PDF (see the README). Credit limits are set per term. The generator's weights are our own judgement (`WEIGHTS` in `generator.js`)
 - Grades are assumed to run A to D with plus and minus, F being a fail. Only the latest grade per course is kept.
 - Instructor and room double-booking is not checked, and there are no waiting lists or email messages.
