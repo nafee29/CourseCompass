@@ -3,7 +3,7 @@ const bcrypt = require('bcryptjs');
 const app = require('../../src/app');
 const prisma = require('../../src/lib/prisma');
 
-const PASSWORD = 'Testing@123';
+const PASSWORD = `Aa1!${require('crypto').randomUUID()}`; // new for every run
 const DAY = 86400000;
 const hash = bcrypt.hashSync(PASSWORD, 4);
 

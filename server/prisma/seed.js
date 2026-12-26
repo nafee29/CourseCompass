@@ -5,13 +5,13 @@
 // Running it again erases the database first.
 require('dotenv').config({ quiet: true, path: require('path').join(__dirname, '..', '.env') });
 const bcrypt = require('bcryptjs');
+const crypto = require('crypto');
 const prisma = require('../src/lib/prisma');
 const { rebuildTermConflicts } = require('../src/services/conflicts');
+const { setStaffPasswords, report } = require('../scripts/staff-passwords');
 const { courseMatcher, norm } = require('../src/lib/courseMatch');
 const { groups, sampleRules } = require('./catalogue');
 const timetable = require('./timetable/timetable.json');
-
-const DEMO_PASSWORD = 'REMOVED';
 
 // ---- Turning class blocks into sections -----------------------------------------------------
 // A block such as "BCS-6AB" holds theory classes shared by BCS-6A and BCS-6B plus 6A's labs;
@@ -125,11 +125,13 @@ async function main() {
   }
   await prisma.$transaction((tx) => rebuildTermConflicts(tx, term.id));
 
-  const passwordHash = await bcrypt.hash(DEMO_PASSWORD, 10);
+  // Random first, so an account without a usable STAFF_PASSWORD is locked rather than open.
+  const passwordHash = await bcrypt.hash(crypto.randomBytes(32).toString('base64url'), 10);
   const account = (name, handle, role) => prisma.user.create({ data: { name, email: `${handle}@coursecompass.test`, role, passwordHash } });
   await account('Registrar Office', 'admin', 'ADMIN');
   await account('Dr. Salman Raza', 'advisor', 'ADVISOR');
   await account('Dr. Nida Farhan', 'advisor2', 'ADVISOR');
+  report(await setStaffPasswords(prisma, process.env.STAFF_PASSWORD));
 
   const teachers = new Set((await prisma.section.findMany({ select: { instructor: true } })).map((s) => s.instructor));
   console.log(`Seeded ${courseId.size} courses and ${sectionCount} ${timetable.term} sections taught by ${teachers.size} teachers, from ${timetable.source}.`);
@@ -147,11 +149,6 @@ async function main() {
   }
 }
 
-module.exports = { DEMO_PASSWORD };
-
-// Only when run directly: loading this file for the password must never erase the database.
-if (require.main === module) {
-  main()
-    .catch((err) => { console.error(err); process.exitCode = 1; })
-    .finally(() => prisma.$disconnect());
-}
+main()
+  .catch((err) => { console.error(err); process.exitCode = 1; })
+  .finally(() => prisma.$disconnect());

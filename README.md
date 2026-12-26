@@ -89,8 +89,8 @@ To use your own PostgreSQL, change `DATABASE_URL` in `server/.env`.
 | `advisor@coursecompass.test` | Advisor (Dr. Salman Raza) |
 | `advisor2@coursecompass.test` | Advisor (Dr. Nida Farhan) |
 
-On your own computer their password is `DEMO_PASSWORD` in [server/prisma/seed.js](server/prisma/seed.js);
-it does not work on the live site. There are no
+On your own computer their password is `STAFF_PASSWORD` in `server/.env`, a private file that setup
+creates with a random password. It does not work on the live site. There are no
 student accounts: a student registers on the sign-in page with a registration number such as `FA24-BCS-001`.
 
 ## Try it
@@ -155,8 +155,7 @@ up later ones. It stops after 2.5 seconds. More in [docs/DOCUMENTATION.md](docs/
 3. Every push to `main` deploys again and applies new migrations. The first deploy also loads the
    starting data.
 4. In **Settings > Environment Variables** add `STAFF_PASSWORD` with a private password for the staff
-   accounts, then redeploy. The password in the code never works on a deployed site: until
-   `STAFF_PASSWORD` is set, the staff accounts there are locked.
+   accounts, then redeploy. Until it is set, the staff accounts there are locked.
 
 ## Known limitations
 
@@ -183,7 +182,6 @@ docs/                   documentation, Postman       server/tests            uni
 | [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md) | Architecture, ER diagram, algorithms, security, design decisions and testing |
 | [docs/CourseCompass.postman_collection.json](docs/CourseCompass.postman_collection.json) | API requests to try in Postman |
 | [docs/Course_Compass_Guide.docx](docs/Course_Compass_Guide.docx) | Guide to the project and its main features |
-| [CSC336_ProjectProposal_Team12_CourseCompass.pdf](CSC336_ProjectProposal_Team12_CourseCompass.pdf) | The original project proposal |
 
 ## Contributors
 

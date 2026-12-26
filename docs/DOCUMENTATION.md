@@ -199,7 +199,7 @@ New CGPA = (previous credits x CGPA + semester credits x GPA) / all credits.
 - Deactivating an account takes effect on the next request, not when the token expires.
 - Zod validates every body, query and id. Prisma sends parameters separately, which prevents SQL injection; React escapes output.
 - Secrets live in `server/.env`, which is created on setup and never committed.
-- On a deployed site the seeded staff accounts use the private setting `STAFF_PASSWORD`, applied on every build by `server/scripts/staff-passwords.js`. Without it they are locked, because `DEMO_PASSWORD` is in the source code.
+- No password is in the source code. The seeded staff accounts use the private setting `STAFF_PASSWORD` (random in `server/.env`, or an environment variable on a deployed site), applied by `server/scripts/staff-passwords.js`. Without it they are locked.
 - **Result card import.** `POST /transcript/import` takes the PDF as the raw body (at most 5 MB, must start with
   `%PDF-`, at most 20 pages), reads its text with pdfjs with scripting off, and only previews; nothing is saved.
   A card whose registration number differs from the signed-in student's is refused (409). The student then

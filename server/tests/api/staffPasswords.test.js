@@ -1,15 +1,15 @@
 const bcrypt = require('bcryptjs');
+const { randomUUID } = require('crypto');
 const prisma = require('../../src/lib/prisma');
-const { protectStaff } = require('../../scripts/staff-passwords');
-const { DEMO_PASSWORD } = require('../../prisma/seed');
+const { setStaffPasswords } = require('../../scripts/staff-passwords');
 
-const PRIVATE = 'Only-4-this-test!';
+const [OLD, NEW] = [`Aa1!${randomUUID()}`, `Aa1!${randomUUID()}`];
 const emails = { admin: 'admin@coursecompass.test', other: 'someone@coursecompass.test' };
 const matches = async (email, value) => bcrypt.compare(value, (await prisma.user.findUnique({ where: { email } })).passwordHash);
 
 beforeEach(async () => {
   await prisma.user.deleteMany({ where: { email: { in: Object.values(emails) } } });
-  const passwordHash = await bcrypt.hash(DEMO_PASSWORD, 4);
+  const passwordHash = await bcrypt.hash(OLD, 4);
   for (const email of Object.values(emails)) await prisma.user.create({ data: { name: 'Staff', email, role: 'ADMIN', passwordHash } });
 });
 afterAll(async () => {
@@ -17,16 +17,19 @@ afterAll(async () => {
   await prisma.$disconnect();
 });
 
-test.each([[undefined], ['weak'], [DEMO_PASSWORD]])('locks the published password when the setting is unusable', async (value) => {
-  expect((await protectStaff(value)).problem).toBeTruthy();
-  expect(await matches(emails.admin, DEMO_PASSWORD)).toBe(false);
+test.each([[undefined], ['weak']])('changes nothing when the setting is unusable (%s)', async (value) => {
+  expect(await setStaffPasswords(prisma, value)).toMatchObject({ problem: expect.any(String), changed: 0 });
+  expect(await matches(emails.admin, OLD)).toBe(true);
 });
 
-test('uses the private password, keeps it on later builds and leaves other accounts alone', async () => {
-  await protectStaff(PRIVATE);
-  expect(await matches(emails.admin, PRIVATE)).toBe(true);
-  expect((await protectStaff(PRIVATE)).changed).toBe(0);
-  await protectStaff(undefined);
-  expect(await matches(emails.admin, PRIVATE)).toBe(true);
-  expect(await matches(emails.other, DEMO_PASSWORD)).toBe(true);
+test('sets the private password once and leaves other accounts alone', async () => {
+  expect((await setStaffPasswords(prisma, NEW)).changed).toBe(1);
+  expect(await matches(emails.admin, NEW)).toBe(true);
+  expect((await setStaffPasswords(prisma, NEW)).changed).toBe(0);
+  expect(await matches(emails.other, OLD)).toBe(true);
+});
+
+test('the seed holds no password', () => {
+  const source = require('fs').readFileSync(require.resolve('../../prisma/seed'), 'utf8');
+  expect(source).not.toMatch(/password\w*\s*=\s*['"]/i);
 });

@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "CourseCompass",
-    "description": "Set the collection variable 'password' to DEMO_PASSWORD from server/prisma/seed.js, then run a sign-in request. It stores the token for the others.",
+    "description": "Set the collection variable 'password' to STAFF_PASSWORD from your server/.env, then run a sign-in request. It stores the token for the others.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {
